@@ -1,0 +1,70 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "open-DARTS 2.1.0 • Run two-phase example",
+      "type": "process",
+      "command": "/bin/bash",
+      "args": [
+        "${workspaceFolder}/run_darts.sh"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DARTS: Run configured case in current folder",
+      "type": "process",
+      "command": "/bin/bash",
+      "args": [
+        "${workspaceFolder}/run_darts.sh",
+        "${workspaceFolder}/darts_case.py",
+        "run",
+        "${fileDirname}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DARTS: Run current model file and make figures",
+      "type": "process",
+      "command": "/bin/bash",
+      "args": [
+        "${workspaceFolder}/run_darts.sh",
+        "${workspaceFolder}/darts_case.py",
+        "run",
+        "${file}",
+        "--days",
+        "${input:dartsDays}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DARTS: Refresh figures from saved results",
+      "type": "process",
+      "command": "/bin/bash",
+      "args": [
+        "${workspaceFolder}/run_darts.sh",
+        "${workspaceFolder}/plot_results.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "dartsDays",
+      "type": "promptString",
+      "description": "Simulate to day",
+      "default": "1000"
+    }
+  ]
+}

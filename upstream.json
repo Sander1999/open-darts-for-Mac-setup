@@ -1,0 +1,39 @@
+{
+  "open-darts": {
+    "version": "2.1.0",
+    "tag": "v2.1.0",
+    "commit": "a4689b725d1ffddb32973e0d6cdcb9b64fd5eac2",
+    "submodules": {
+      "MshIO": "96da8427d479a5064a03ce33cbcd2a16d3da25bc",
+      "hypre": "341f9089807934407a52ea8324759f3af1e49a57",
+      "pybind11": "68322895df3d02c94deba6f3a3f531dd5b566cee",
+      "superlu": "83a3c82b9e44c966ca2bc26991ffdb2bf63e1e2b"
+    },
+    "upstream": "https://gitlab.com/open-darts/open-darts",
+    "source_tar_sha256": "9440aaba9a8689a885a08db40d6910396b6a7feeb2062075890cb9d03f9403e6"
+  },
+  "dependencies/darts-flash": {
+    "commit": "8c5bd28af17907d54f0c5f56ac135b93448e6641",
+    "submodules": [
+      " e7248b26a1ed53fa030c5c459f7ea095dfd276ac thirdparty/eigen (e7248b2)",
+      " f5fbe867d2d26e4a0a9177a51f6e568868ad3dc8 thirdparty/pybind11 (f5fbe86)"
+    ]
+  },
+  "dependencies/opm_cpg": {
+    "commit": "eda0f7d42d9df94ee94085405e10a75898545c04",
+    "submodules": [
+      " 2fb3d7cbde264a0b3f921e802f287195387e8263 thirdparty/pybind11 (2fb3d7c)"
+    ]
+  },
+  "source-kit": {
+    "revision": "a96915e853f1b88e8a1e6a87527dbada90aa55b2",
+    "archive_blob": "276878e78c6a2460a93cff35c6eefb7f5c825e15",
+    "url": "https://github.com/Sander1999/open-darts-for-Mac-setup/tree/a96915e853f1b88e8a1e6a87527dbada90aa55b2"
+  },
+  "LLVM OpenMP": {
+    "version": "20.1.8",
+    "source": "https://github.com/llvm/llvm-project/tree/llvmorg-20.1.8/openmp",
+    "package": "https://conda.anaconda.org/conda-forge/osx-arm64/llvm-openmp-20.1.8-h4a912ad_3.conda",
+    "sha256": "09585f9d532eab024b0cb17b0797a6b4c381ee1f4e8643a2068b511caf843796"
+  }
+}

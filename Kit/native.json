@@ -1,0 +1,23 @@
+[
+  {
+    "name": "open-darts",
+    "version": "2.1.0",
+    "filename": "open_darts-2.1.0-cp311-cp311-macosx_14_0_arm64.whl",
+    "size": 18498084,
+    "sha256": "39c86aa9ba842382df0c919facedf04aa245088cc75e62196b9756a145072a99"
+  },
+  {
+    "name": "open-darts-flash",
+    "version": "0.14.0",
+    "filename": "open_darts_flash-0.14.0-cp311-cp311-macosx_14_0_arm64.whl",
+    "size": 1139242,
+    "sha256": "635cb4f209bb1eb3a4bff08d7f7ef38c14ddee4089223269316173e28d9d83db"
+  },
+  {
+    "name": "opmcpg",
+    "version": "1.0.0",
+    "filename": "opmcpg-1.0.0-cp311-cp311-macosx_14_0_arm64.whl",
+    "size": 112738,
+    "sha256": "a0ab23cc1109ca63b3c74f1df3dad4ced6a03caee407eb5eb260359bc2782f0b"
+  }
+]

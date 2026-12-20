@@ -1,0 +1,24 @@
+{
+  "name": "geothermal",
+  "description": "Simplified liquid-water teaching reservoir. Execution demonstration; not field calibrated.",
+  "model_file": "model.py",
+  "factory": "Model",
+  "model_kwargs": {
+    "parameters": {
+      "nx": 100,
+      "initial_pressure_bar": 200.0,
+      "initial_temperature_K": 350.0,
+      "injection_temperature_K": 300.0,
+      "injection_rate_model_units": 5.0,
+      "production_bhp_bar": 180.0
+    }
+  },
+  "init_kwargs": {},
+  "report_times_days": [
+    100.0,
+    365.0,
+    1000.0
+  ],
+  "threads": 2,
+  "csv": false
+}

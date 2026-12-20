@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "${env:HOME}/.local/share/python-envs/open-darts-2.1.0-arm64/current/python/bin/python3.11",
+    "python.terminal.activateEnvironment": false
+}

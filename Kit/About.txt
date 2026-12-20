@@ -1,0 +1,24 @@
+open-DARTS Setup for Apple silicon  •  2.1.0
+
+This independent community build installs a private copy of Python 3.11.16 and open-DARTS 2.1.0 for your account. The application is signed locally and has no Apple notarisation. Download it only from the repository linked below. If macOS blocks opening it, follow Apple's guidance or use the supplied build sources. Do not change global security settings.
+
+Installer and corresponding source
+https://github.com/Sander1999/open-darts-for-Mac-setup/releases/tag/v2.1.0
+
+Before the first run, reserve 3 GB of free space. Setup fetches about 243 MB from Astral's python-build-standalone release on GitHub and from PyPI. Each file has a pinned SHA-256 digest. Verified downloads are reused after an interruption. This app sends no project files. Use the log if the setup needs attention.
+
+Installed interpreter
+~/.local/share/python-envs/open-darts-2.1.0-arm64/current/python/bin/python3.11
+
+Editable examples and results
+~/Open-DARTS/2.1.0
+An existing project folder is preserved and a unique project folder is created if needed. The test uses the packaged example. It does not import editable projects. Only open and run model scripts you trust.
+
+What the test covers
+A unit-volume corner point grid, the native libraries and the upstream two-phase model with 100 reservoir cells at day one. The example checks the full simulator state against a separately compiled 2.1.0 reference. This tests that installation. It cannot establish the validity of an arbitrary model. The setup targets the CPU with OpenMP. GPU solvers and native PHREEQC and Reaktoro backends are outside this build.
+
+Source and licensing
+The upstream open-DARTS source is at https://gitlab.com/open-darts/open-darts/-/tree/v2.1.0 (a4689b725d1ffddb32973e0d6cdcb9b64fd5eac2). The native distribution of open-DARTS and opmcpg uses GPLv3 terms as described by upstream. See Licences for the GPL, upstream notices and the other dependency licences. DARTS-flash 0.14.0, OPM grids 1.0.0 and LLVM OpenMP 20.1.8 are included. The corresponding source archive with Mac changes, assembly scripts and dependency sources is provided alongside this download. Separate Python packages and runtimes retain their own licences.
+
+Nederlandse uitleg
+Kies Installeer en test. De installatie haalt voor je eigen account circa 243 MB op, controleert de bestanden en rekent een voorbeeld van één dag door. Via Open voorbeelden vind je de invoer en resultaten. Via Kopieer Python-pad kies je deze omgeving in een editor. Bij een onderbreking kun je opnieuw proberen. Je eigen modellen en andere Python-omgevingen blijven intact. Deze onafhankelijke Mac-uitgave is lokaal ondertekend en is niet door Apple genotariseerd.
